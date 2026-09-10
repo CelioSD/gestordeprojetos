@@ -1,0 +1,33 @@
+{
+  "projetos": [
+    {
+      "id": "mhaNNlC-GRU",
+      "nome": "Projeto 1",
+      "descricao": "Descri",
+      "tarefas": [
+        {
+          "id": 1788921999943,
+          "titulo": "nova  tarefa",
+          "descricao": "nova descr",
+          "data": "2026-09-17T00:00:00.000Z",
+          "status": "pendente"
+        }
+      ]
+    },
+    {
+      "id": "HBx1NeyCLfc",
+      "nome": "Novo projeto",
+      "descricao": "desixa",
+      "tarefas": [
+        {
+          "id": 1789038616460,
+          "titulo": "tpc",
+          "descricao": "uyeah",
+          "data": "2026-09-14T00:00:00.000Z",
+          "status": "concluída"
+        }
+      ]
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
