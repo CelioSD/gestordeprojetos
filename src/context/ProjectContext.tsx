@@ -1,8 +1,6 @@
 import { createContext, useState, ReactNode, useEffect } from "react";
 import { ProjectInterface } from "../interfaces/ProjetoInterface";
 import { Status, TaskInterface } from "../interfaces/TaskInterface";
-import { error } from "console";
-// import { Project } from "../classes/Project";
 
 interface ProjectContextInterface{
     projetos: ProjectInterface[];

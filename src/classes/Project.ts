@@ -1,15 +1,16 @@
 import {Task} from './task';
+import { Entidade } from './Entidades';
 
-export class Project {
+
+export class Project extends Entidade {
     nome: string;
     descricao: string;
     tarefas: Task[];
-    id: number;
     constructor(nome:string, descricao:string, tarefas:Task[], id:number){
+        super(id);
         this.nome = nome;
         this.descricao = descricao;
         this.tarefas= tarefas;
-        this.id = id;
     }
 
     adicionarTarefa(tarefa:Task) {
