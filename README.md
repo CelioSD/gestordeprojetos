@@ -61,7 +61,7 @@ Antes de executar o projeto, é necessário ter instalado:
 Clonar o repositório:
 
 ```bash
-git clone URL_DO_REPOSITORIO
+git [clone URL_DO_REPOSITORIO](https://github.com/CelioSD/gestordeprojetos.git)
 ```
 
 Entrar na pasta do projeto:
