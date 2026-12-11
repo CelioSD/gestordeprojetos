@@ -30,6 +30,9 @@ test("deve mostrar 50% de progresso quando metade das tarefas está concluída",
 
     const contextoFalso = {
         projetos: [ projetoFalso2],
+        carregando: false,
+        erro: null,
+        erroOperacao: null,
         adicionarProjeto: jest.fn(),
         editarProjeto: jest.fn(),
         removerProjeto: jest.fn(),

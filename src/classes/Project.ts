@@ -13,18 +13,21 @@ export class Project extends Entidade {
         this.tarefas= tarefas;
     }
 
-    adicionarTarefa(tarefa:Task) {
-        this.tarefas.push(tarefa)
+    adicionarTarefa(tarefa: Task) {
+        this.tarefas = [...this.tarefas, tarefa];
     }
 
-    editarTarefa(id:number, novoTitulo: string){
-        const novaTarefa = this.tarefas.find((tf)=> tf.id === id)
-        if(!novaTarefa){
-            throw new Error ('Nenhuma tarefa encontrada');
-        }else{
+    editarTarefa(
+        id: number,
+        dados: Partial<Pick<Task, "titulo" | "descricao" | "data" | "status">>
+    ) {
+        const tarefa = this.tarefas.find((tf) => tf.id === id);
 
-            novaTarefa.titulo = novoTitulo;
+        if (!tarefa) {
+            throw new Error("Nenhuma tarefa encontrada");
         }
+
+        Object.assign(tarefa, dados);
     }
 
     removerTarefa(id:number){

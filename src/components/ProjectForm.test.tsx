@@ -7,6 +7,9 @@ test("deve adicionar um projeto", () => {
 
     const contextoFalso = {
         projetos: [],
+        carregando: false,
+        erro: null,
+        erroOperacao: null,
         adicionarProjeto,
         editarProjeto: jest.fn(),
         removerProjeto: jest.fn(),
@@ -22,13 +25,9 @@ test("deve adicionar um projeto", () => {
         </ProjectContext.Provider>
     );
 
-    // const inputNome = screen.getByLabelText(/nome do projeto/i);
     const inputDescricao = screen.getByLabelText(/descrição do projeto/i);
     const botao = screen.getByRole("button");
 
-    // fireEvent.change(inputNome, {
-    //     target: { value: "Projeto Teste" }
-    // });
 
     fireEvent.change(inputDescricao, {
         target: { value: "Descrição Teste" }

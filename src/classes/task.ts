@@ -1,7 +1,7 @@
 
 import { Entidade } from './Entidades';
 
-type Status = "pendente" | "em progresso" | "concluída";
+export type Status = "pendente" | "em progresso" | "concluída";
 
 export class Task extends Entidade {
     titulo: string;
