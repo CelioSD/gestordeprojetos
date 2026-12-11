@@ -122,6 +122,8 @@ Para gerar a versão otimizada da aplicação:
 
 ```bash
 npm run build
+
+npm start
 ```
 
 Os ficheiros de produção serão gerados na pasta `build/`.
@@ -132,8 +134,6 @@ A aplicação utiliza o JSON Server como API REST para simular a persistência d
 
 Os dados dos projetos e das respetivas tarefas são armazenados no ficheiro `db.json`.
 
-## Autor
 
 **Mauro Dias**
 
-Projeto desenvolvido no âmbito de um exercício prático de desenvolvimento web com React e TypeScript.
